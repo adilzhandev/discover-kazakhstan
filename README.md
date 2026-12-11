@@ -1,11 +1,33 @@
-# Discover Kazakhstan — Travel Website
+<div align="center">
 
-**Author:** Adilzhan Kuandykov  
-**Group:** SE-2526
+# 🏔 Discover Kazakhstan — Travel Website
+
+**A responsive travel agency site: tours, gallery, pricing table and booking form.**
+
+Assignment 3 · *Web Technologies 1* · Astana IT University
+
+### [🔗 Open the live website](https://adilzhandev.github.io/AITU-WT-A3/)
+
+![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-WT-A3?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-WT-A3?style=flat-square)
+
+[Pages](#pages) •
+[Features implemented](#features-implemented) •
+[Project structure](#project-structure) •
+[How to run](#how-to-run) •
+[Deployment (GitHub Pages)](#deployment-github-pages) •
+[Photo credits](#photo-credits)
+
+</div>
+
+---
 
 **Topic:** A travel agency website that presents tours across Kazakhstan (canyons, mountain lakes, Silk Road cities).
 
-**Live demo:** https://adilzhandev.github.io/assignment3_web/
+**Live demo:** https://adilzhandev.github.io/AITU-WT-A3/
 
 ## Pages
 | Page | File | What it shows |
@@ -70,3 +92,11 @@ All photos are from [Wikimedia Commons](https://commons.wikimedia.org/) and are 
 | [`images/medeu.jpg`](https://commons.wikimedia.org/wiki/File:Medeobanen1.jpg) | Kefi | CC0 |
 
 Team photos (`images/team/`) are stock portraits from [randomuser.me](https://randomuser.me/). The team members are fictional.
+
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>
