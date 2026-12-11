@@ -93,10 +93,8 @@ All photos are from [Wikimedia Commons](https://commons.wikimedia.org/) and are 
 
 Team photos (`images/team/`) are stock portraits from [randomuser.me](https://randomuser.me/). The team members are fictional.
 
----
+## 👤 Author
 
-<div align="center">
+<img src="https://github.com/adilzhandev.png" width="40" align="left">
 
-**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
-
-</div>
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · Astana IT University
