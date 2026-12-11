@@ -6,13 +6,13 @@
 
 Assignment 3 · *Web Technologies 1* · Astana IT University
 
-### [🔗 Open the live website](https://adilzhandev.github.io/AITU-WT-A3/)
+### [🔗 Open the live website](https://adilzhandev.github.io/discover-kazakhstan-/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-WT-A3?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-WT-A3?style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/discover-kazakhstan-?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/discover-kazakhstan-?style=flat-square)
 
 [Pages](#pages) •
 [Features implemented](#features-implemented) •
@@ -27,7 +27,7 @@ Assignment 3 · *Web Technologies 1* · Astana IT University
 
 **Topic:** A travel agency website that presents tours across Kazakhstan (canyons, mountain lakes, Silk Road cities).
 
-**Live demo:** https://adilzhandev.github.io/AITU-WT-A3/
+**Live demo:** https://adilzhandev.github.io/discover-kazakhstan-/
 
 ## Pages
 | Page | File | What it shows |
